@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+body{
+    font-family: cairo;
+
+    /* height: 7000px;  */
+}
+h1 , h2 , h3{
+    font-family: Almarai;
+}
+
+.btn{
+    background-color:  #F59E0B;
+    color: white;
+    padding: 10px 20px ;
+    border-radius: 6px;
+    border:none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    
+}
+.btn:hover{
+     background-color: #D97706;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(245, 158, 11, 0.3);
+}
+.btn-primary:active {
+  transform: translateY(0);
+}
+.img-translate {
+    animation: translate-img 1s ease-in-out infinite;
+}
+@keyframes translate-img {
+    0%,
+    100%{
+        transform: translateX(-5px);
+    }
+    50% {
+        transform: translateX(5px);
+    }
+}
+
+
+.img-translatey {
+    animation: translatey-img 1s ease-in-out infinite;
+}
+@keyframes translatey-img {
+    0%,
+    100%{
+        transform: translateY(10px);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+}
