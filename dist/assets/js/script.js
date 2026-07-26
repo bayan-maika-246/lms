@@ -117,7 +117,7 @@ const swiper = new Swiper('.swiper', {
   // Optional parameters
   direction: 'horizontal',
   loop: true,
-
+  responsive: true,
   // If we need pagination
   pagination: {
     el: '.swiper-pagination',
@@ -135,12 +135,13 @@ const swiper = new Swiper('.swiper', {
   },
   breakpoints: {
    320: {
-      slidesPerView: 2,
-      spaceBetween: 20,
+      slidesPerView: 1,
+      spaceBetween: 30,
+     
     },
     570: {
-      slidesPerView: 3,
-      spaceBetween: 30,
+      slidesPerView: 4,
+      spaceBetween: 10,
     },
     768: {
       slidesPerView: 4,
